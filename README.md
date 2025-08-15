@@ -14,7 +14,7 @@ It showcases a modern, minimal design and can be used as a template for personal
 - JavaScript
 
 ## Live Demo
-[Click here to view](https://your-github-username.github.io/zova-website/)
+[Click here to view](https://zova.netlify.app/)
 
 ---
 Made with ❤ by Akash Hazra
